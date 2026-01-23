@@ -6,7 +6,7 @@ import java.util.List;
 /**
  * 注册时元数据
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月26日 17时23分
  */
 public class RegistryMetadata implements Serializable {

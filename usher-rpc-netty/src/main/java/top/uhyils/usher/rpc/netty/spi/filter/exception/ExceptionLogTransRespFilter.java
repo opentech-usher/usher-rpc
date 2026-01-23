@@ -11,7 +11,7 @@ import top.uhyils.usher.rpc.netty.spi.step.template.ProviderResponseExceptionExt
 import top.uhyils.usher.rpc.netty.spi.step.template.impl.ProviderResponseExceptionExtensionFactory;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2024年11月15日 12时36分
  */
 @RpcSpi(order = 9000)

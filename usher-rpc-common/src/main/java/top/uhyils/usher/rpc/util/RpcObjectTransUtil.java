@@ -9,7 +9,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiManager;
 import top.uhyils.usher.rpc.spi.param.ParamTransExtension;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年02月16日 13时10分
  */
 public class RpcObjectTransUtil {

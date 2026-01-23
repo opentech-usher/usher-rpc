@@ -13,7 +13,7 @@ import top.uhyils.usher.rpc.netty.spi.step.template.ConsumerResponseDataExtensio
 import top.uhyils.usher.rpc.spi.RpcSpiManager;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月21日 10时58分
  */
 public class RpcConsumerHandler extends SimpleChannelInboundHandler<ByteBuf> {

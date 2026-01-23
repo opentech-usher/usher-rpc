@@ -8,7 +8,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 /**
  * rpc正常响应内容
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 11时03分
  */
 public class RpcResponseContentImpl extends AbstractRpcContent implements RpcResponseContent {

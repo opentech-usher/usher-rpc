@@ -7,7 +7,7 @@ import top.uhyils.usher.UsherThreadLocal;
 /**
  * 传递时的header暂存地
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年02月11日 09时08分
  */
 public class RpcHeaderContext {

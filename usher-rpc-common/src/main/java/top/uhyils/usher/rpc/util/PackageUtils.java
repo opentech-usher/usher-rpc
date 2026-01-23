@@ -21,7 +21,7 @@ import org.apache.commons.lang3.StringUtils;
 import top.uhyils.usher.util.LogUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月29日 07时14分
  */
 public class PackageUtils {

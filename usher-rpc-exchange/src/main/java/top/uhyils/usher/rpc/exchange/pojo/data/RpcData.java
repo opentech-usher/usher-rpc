@@ -7,7 +7,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * rpc数据体
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 10时14分
  */
 public interface RpcData extends RpcSpiExtension {

@@ -8,7 +8,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * 异常的优先级顺序为 RpcBusinessException -> RpcException -> Throwable
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年07月05日 17时02分
  */
 public interface ProviderResponseExceptionExtension extends RpcSpiExtension {

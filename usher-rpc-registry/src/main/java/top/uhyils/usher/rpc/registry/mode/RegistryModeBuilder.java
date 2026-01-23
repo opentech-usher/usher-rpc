@@ -17,7 +17,7 @@ import top.uhyils.usher.rpc.registry.pojo.RegistryProviderNecessaryInfo;
 import top.uhyils.usher.util.IpUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年06月08日 08时50分
  */

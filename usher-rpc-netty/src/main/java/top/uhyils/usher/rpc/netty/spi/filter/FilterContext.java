@@ -8,7 +8,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 /**
  * invoker时传递的上下文
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月19日 07时21分
  */
 public class FilterContext {

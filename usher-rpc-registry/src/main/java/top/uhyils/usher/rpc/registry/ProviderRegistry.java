@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.registry;
 /**
  * 服务提供者注册层
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年08月04日 08时56分
  */
 public interface ProviderRegistry extends Registry {

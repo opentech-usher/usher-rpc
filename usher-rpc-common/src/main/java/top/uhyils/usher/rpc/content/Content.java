@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.content;
 /**
  * 程序中用到的常量
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年06月10日 07时25分
  */
 public interface Content {

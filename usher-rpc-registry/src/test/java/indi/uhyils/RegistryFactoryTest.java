@@ -22,7 +22,7 @@ import top.uhyils.usher.rpc.registry.mode.RegistryCenterHandler;
 import top.uhyils.usher.rpc.registry.mode.nacos.NacosConsumerRegistryCenterHandler;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月27日 16时20分
  */
 @UsherRpc

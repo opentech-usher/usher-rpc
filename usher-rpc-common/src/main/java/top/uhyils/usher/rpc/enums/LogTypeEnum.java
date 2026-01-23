@@ -1,7 +1,7 @@
 package top.uhyils.usher.rpc.enums;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年04月25日 09时04分
  */
 public enum LogTypeEnum {

@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * rpc调用中的netty
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月20日 13时42分
  */
 public interface RpcNetty extends RpcSpiExtension {

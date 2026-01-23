@@ -7,7 +7,7 @@ import java.util.Map;
 /**
  * rpc总配置
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月16日 10时27分
  */
 public class RpcConfig implements Serializable {

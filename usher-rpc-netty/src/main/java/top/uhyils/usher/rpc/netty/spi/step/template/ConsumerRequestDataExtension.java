@@ -8,7 +8,7 @@ import top.uhyils.usher.rpc.netty.spi.step.base.RpcRequestExtension;
 /**
  * 消费者,请求,RpcData类型
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月18日 08时17分
  */
 public interface ConsumerRequestDataExtension extends RpcConsumerExtension, RpcDataExtension, RpcRequestExtension {

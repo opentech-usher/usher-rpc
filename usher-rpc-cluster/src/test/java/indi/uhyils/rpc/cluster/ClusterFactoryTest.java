@@ -16,7 +16,7 @@ import top.uhyils.usher.rpc.netty.function.FunctionOneInterface;
 import top.uhyils.usher.rpc.netty.pojo.NettyInitDto;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月25日 18时58分
  */
 class ClusterFactoryTest {

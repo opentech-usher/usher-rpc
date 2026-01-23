@@ -5,7 +5,7 @@ import java.util.Objects;
 import top.uhyils.usher.rpc.netty.callback.RpcCallBack;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月25日 09时04分
  */
 public class NettyInitDto implements Serializable {

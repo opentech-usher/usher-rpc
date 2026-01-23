@@ -1,7 +1,7 @@
 package top.uhyils.usher.rpc.exception;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年08月08日 09时34分
  */
 public class RpcShowDownException extends RpcException {

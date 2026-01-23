@@ -5,7 +5,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * 注册中心管理器
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年08月04日 09时08分
  */
 public interface UsherRpcRegistryManager extends RpcSpiExtension {

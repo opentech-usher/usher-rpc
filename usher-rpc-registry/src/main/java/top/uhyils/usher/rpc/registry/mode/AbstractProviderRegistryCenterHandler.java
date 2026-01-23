@@ -10,7 +10,7 @@ import top.uhyils.usher.util.CollectionUtil;
 /**
  * 生产者注册中心句柄
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年04月23日 15时24分
  */
 public abstract class AbstractProviderRegistryCenterHandler extends AbstractRegistryCenterHandler implements ProviderRegistryCenterHandler {

@@ -13,7 +13,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * 服务集群
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月25日 09时29分
  */
 public interface Cluster extends RpcSpiExtension {

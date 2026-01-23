@@ -14,7 +14,7 @@ import top.uhyils.usher.util.SpringUtil;
 /**
  * rpc 泛化接口
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年04月24日 17时29分
  */
 public class RpcApiUtil {

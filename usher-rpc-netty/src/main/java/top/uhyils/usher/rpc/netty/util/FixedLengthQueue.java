@@ -8,7 +8,7 @@ import org.apache.commons.lang3.ArrayUtils;
 /**
  * 定长队列 环状
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月25日 14时02分
  */
 public class FixedLengthQueue<T extends Serializable> implements Serializable {

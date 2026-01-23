@@ -27,7 +27,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * 初始化RPC需要的一些东西
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月15日 16时12分
  */
 @Configuration

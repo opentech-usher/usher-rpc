@@ -24,7 +24,7 @@ import top.uhyils.usher.rpc.netty.spi.filter.invoker.RpcInvoker;
 import top.uhyils.usher.util.LogUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月20日 15时06分
  */
 @RpcSpi(single = false)

@@ -7,7 +7,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 /**
  * 抽象rpc体工厂
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月21日 10时07分
  */
 public abstract class AbstractRpcFactory implements RpcFactory {

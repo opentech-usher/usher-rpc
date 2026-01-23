@@ -14,7 +14,7 @@ import top.uhyils.usher.rpc.registry.mode.RegistryCenterHandlerFactory;
 import top.uhyils.usher.util.LogUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年04月23日 13时56分
  */
 @RpcSpi(single = false)

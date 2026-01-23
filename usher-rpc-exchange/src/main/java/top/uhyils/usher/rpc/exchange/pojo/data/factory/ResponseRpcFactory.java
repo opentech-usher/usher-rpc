@@ -5,7 +5,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 import top.uhyils.usher.rpc.exchange.pojo.head.RpcHeader;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年07月06日 15时31分
  */
 public interface ResponseRpcFactory extends RpcFactory {

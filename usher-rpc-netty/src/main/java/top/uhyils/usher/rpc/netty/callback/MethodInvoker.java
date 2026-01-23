@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * 方法执行器,最后一步,通过参数执行方法
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年07月20日 09时50分
  */
 public interface MethodInvoker extends RpcSpiExtension {

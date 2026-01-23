@@ -4,7 +4,7 @@ import top.uhyils.usher.rpc.config.RpcConfigFactory;
 import top.uhyils.usher.rpc.spi.RpcSpiManager;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年07月01日 09时55分
  */
 public final class RpcExceptionDealFactory {

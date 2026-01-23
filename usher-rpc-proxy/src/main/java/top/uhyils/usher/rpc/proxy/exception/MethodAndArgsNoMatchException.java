@@ -5,7 +5,7 @@ import top.uhyils.usher.rpc.exception.RpcException;
 
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年07月08日 20时43分
  */

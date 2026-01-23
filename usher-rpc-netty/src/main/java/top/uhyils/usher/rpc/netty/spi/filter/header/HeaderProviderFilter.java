@@ -11,7 +11,7 @@ import top.uhyils.usher.rpc.netty.spi.filter.invoker.RpcInvoker;
 /**
  * 动态代码header 获取filter
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年02月11日 19时13分
  */
 @RpcSpi(order = 101)

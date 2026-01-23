@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 /**
  * 请求内容装载工厂
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 14时09分
  */
 public class RpcRequestContentFactory {

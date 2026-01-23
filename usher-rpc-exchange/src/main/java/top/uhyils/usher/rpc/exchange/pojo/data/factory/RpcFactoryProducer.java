@@ -8,7 +8,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * Rpc工厂生成器
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月19日 10时07分
  */
 public class RpcFactoryProducer {

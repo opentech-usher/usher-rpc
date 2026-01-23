@@ -4,7 +4,7 @@ package top.uhyils.usher.rpc.config;
 /**
  * rpc配置工厂
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月21日 20时03分
  */
 public class RpcConfigFactory {

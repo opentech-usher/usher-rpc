@@ -32,7 +32,7 @@ import top.uhyils.usher.util.LogUtil;
 import top.uhyils.usher.util.StringUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年04月23日 14时01分
  */
 @RpcSpi(single = false)

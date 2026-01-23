@@ -4,7 +4,7 @@ import top.uhyils.usher.UsherThreadLocal;
 import top.uhyils.usher.util.StringUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年03月21日 09时53分
  */
 public class ClusterNameContext {

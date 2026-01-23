@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.registry.pojo.RegistryModelInfo;
 /**
  * 是{@link RegistryCenterHandler}的推荐实现,可以在此基础上小部分的调整具体逻辑
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年03月30日 17时05分
  */
 public abstract class AbstractRegistryCenterHandler implements RegistryCenterHandler {

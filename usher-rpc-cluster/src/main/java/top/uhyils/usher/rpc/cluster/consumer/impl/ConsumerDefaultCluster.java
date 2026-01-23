@@ -25,7 +25,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * 消费者默认的cluster
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月25日 12时23分
  */
 @RpcSpi(single = false)

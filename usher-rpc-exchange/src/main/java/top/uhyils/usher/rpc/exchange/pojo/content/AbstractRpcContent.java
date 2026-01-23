@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 /**
  * 抽象rpc内容体,rpc内容中包含了rpc体的指针,在特殊场合中可以用到
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月21日 21时24分
  */
 public abstract class AbstractRpcContent implements RpcContent {

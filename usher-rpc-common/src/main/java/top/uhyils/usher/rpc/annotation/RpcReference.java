@@ -11,7 +11,7 @@ import java.lang.annotation.Target;
  * 如果在属性上,则会中rpc缓存中获取指定的类注入{@link top.uhyils.usher.rpc.spring.RpcConsumerBeanFieldInjectConfiguration#fieldInject(java.lang.Object)}
  * 如果在方法上,则会判断方法入参是否在缓存中存在{@link top.uhyils.usher.rpc.spring.RpcConsumerBeanFieldInjectConfiguration#methodInject(java.lang.Object)}
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月29日 07时19分
  */
 @Documented

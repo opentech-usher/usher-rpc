@@ -13,7 +13,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * 泛化接口,这里的接口代表了一个rpcConsumer 可以类比为代理之后的类,invoke方法可以执行rpc调用
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月23日 09时42分
  */
 public class GenericService<T> {

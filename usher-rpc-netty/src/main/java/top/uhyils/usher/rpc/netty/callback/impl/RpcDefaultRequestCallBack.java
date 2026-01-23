@@ -44,7 +44,7 @@ import top.uhyils.usher.rpc.util.RpcObjectTransUtil;
 /**
  * 这个只是一个样例,具体如何执行要看下一级
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月23日 19时15分
  */
 @RpcSpi

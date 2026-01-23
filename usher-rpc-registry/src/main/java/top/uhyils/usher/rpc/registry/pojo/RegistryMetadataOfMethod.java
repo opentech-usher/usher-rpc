@@ -5,7 +5,7 @@ import java.io.Serializable;
 /**
  * 方法信息
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月26日 17时52分
  */
 public class RegistryMetadataOfMethod implements Serializable {

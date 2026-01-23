@@ -6,7 +6,7 @@ import java.util.Map;
 /**
  * rpc下的bean工厂
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月29日 06时54分
  */
 public class RpcBeanFactory {

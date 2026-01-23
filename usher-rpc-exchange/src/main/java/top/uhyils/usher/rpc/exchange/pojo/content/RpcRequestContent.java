@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.exchange.pojo.content;
 /**
  * rpc请求内容抽象类,包含请求接口名称,接口版本等信息
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 10时31分
  */
 public interface RpcRequestContent extends RpcContent {

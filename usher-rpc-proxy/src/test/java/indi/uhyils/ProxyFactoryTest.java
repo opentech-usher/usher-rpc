@@ -5,7 +5,7 @@ import top.uhyils.usher.rpc.netty.function.FunctionOneInterface;
 import top.uhyils.usher.rpc.proxy.RpcProxyFactory;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月28日 07时05分
  */
 class ProxyFactoryTest {

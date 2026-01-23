@@ -1,7 +1,7 @@
 package top.uhyils.usher.rpc.netty.function;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月21日 19时31分
  */
 //@RpcService

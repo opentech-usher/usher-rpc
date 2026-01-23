@@ -8,7 +8,7 @@ import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 import top.uhyils.usher.rpc.exchange.pojo.data.factory.RpcFactoryProducer;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 09时23分
  */
 public class UsherRpcContent {

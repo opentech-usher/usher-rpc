@@ -7,7 +7,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 /**
  * 注册中心句柄 是服务级别为单位进行注册与缓存的
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年03月30日 17时03分
  */
 public interface RegistryCenterHandler extends RpcSpiExtension {

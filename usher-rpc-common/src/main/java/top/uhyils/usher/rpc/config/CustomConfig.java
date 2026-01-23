@@ -8,7 +8,7 @@ import java.util.Map;
 /**
  * 个性化配置
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年05月30日 15时43分
  */

@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.netty.callback;
 import top.uhyils.usher.rpc.netty.pojo.NettyInitDto;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2024年11月12日 14时25分
  */
 public interface ReConnCallBack {

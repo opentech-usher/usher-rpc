@@ -4,7 +4,7 @@ import java.lang.reflect.Method;
 import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年07月12日 20时53分
  */

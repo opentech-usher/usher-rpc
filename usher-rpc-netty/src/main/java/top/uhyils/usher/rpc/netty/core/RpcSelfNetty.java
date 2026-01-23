@@ -20,7 +20,7 @@ import top.uhyils.usher.rpc.spi.RpcSpiManager;
 /**
  * 调用自身服务的rpcSelfNetty
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年07月26日 10时16分
  */
 public class RpcSelfNetty<T> implements RpcNettyConsumer {

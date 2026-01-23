@@ -10,7 +10,7 @@ import java.lang.annotation.Target;
 /**
  * 扩展注释,此注释和{META-INF/rpc/}下的文件配合使用
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月18日 07时58分
  * @see top.uhyils.usher.rpc.spi.RpcSpiExtension
  */

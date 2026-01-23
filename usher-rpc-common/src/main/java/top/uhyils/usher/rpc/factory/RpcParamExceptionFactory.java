@@ -7,7 +7,7 @@ import top.uhyils.usher.rpc.exception.RpcRunTimeException;
 /**
  * rpc 参数错误问题
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年06月03日 09时12分
  */

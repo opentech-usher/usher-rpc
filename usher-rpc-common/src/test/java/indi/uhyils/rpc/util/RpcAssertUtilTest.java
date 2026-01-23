@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.util;
 import org.junit.jupiter.api.Test;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年07月15日 23时15分
  */

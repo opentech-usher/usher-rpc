@@ -11,7 +11,7 @@ import top.uhyils.usher.rpc.netty.pojo.NettyInitDto;
 /**
  * 手动分配权重
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年06月10日 08时56分
  */

@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.cluster.enums;
 /**
  * 负载均衡策咯
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月25日 11时05分
  */
 public enum LoadBalanceEnum {

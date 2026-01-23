@@ -5,7 +5,7 @@ import top.uhyils.usher.rpc.netty.spi.step.base.RpcConsumerExtension;
 import top.uhyils.usher.rpc.netty.spi.step.base.RpcResponseExtension;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年07月20日 09时38分
  */
 public interface ProviderResponseObjExtension extends RpcConsumerExtension, RpcResponseExtension {

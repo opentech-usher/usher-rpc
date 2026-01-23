@@ -10,7 +10,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * 消费者注册中心句柄模板
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年04月23日 11时10分
  */
 public abstract class AbstractConsumerRegistryCenterHandler extends AbstractRegistryCenterHandler implements ConsumerRegistryCenterHandler {

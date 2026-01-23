@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.enums.RpcTypeEnum;
 /**
  * rpc 请求响应类型不正确异常
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月22日 10时19分
  */
 public class RpcTypeNotSupportedException extends RpcException {

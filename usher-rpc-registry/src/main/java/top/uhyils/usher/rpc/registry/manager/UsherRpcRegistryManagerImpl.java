@@ -7,7 +7,7 @@ import top.uhyils.usher.rpc.registry.Registry;
 import top.uhyils.usher.rpc.registry.content.RegistryContent;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2022年08月04日 09时22分
  */
 @RpcSpi

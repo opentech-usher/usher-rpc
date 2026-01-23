@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.netty.pojo.InvokeResult;
 import top.uhyils.usher.rpc.spi.RpcSpiExtension;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月23日 18时55分
  */
 public interface RpcCallBack extends RpcSpiExtension {

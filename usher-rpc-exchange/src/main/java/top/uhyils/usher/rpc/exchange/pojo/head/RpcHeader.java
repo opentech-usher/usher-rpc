@@ -5,7 +5,7 @@ import java.io.Serializable;
 /**
  * rpc内容中的header
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 10时21分
  */
 public class RpcHeader implements Serializable {

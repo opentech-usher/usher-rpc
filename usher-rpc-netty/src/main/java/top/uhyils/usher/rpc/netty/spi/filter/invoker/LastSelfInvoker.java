@@ -18,7 +18,7 @@ import top.uhyils.usher.util.ClassUtil;
 import top.uhyils.usher.util.LogUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月21日 21时07分
  */
 public class LastSelfInvoker implements RpcInvoker {

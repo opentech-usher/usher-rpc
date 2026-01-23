@@ -28,7 +28,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * 生产者注册中心句柄 的nacos默认实现 此类为实现句柄的例子可以通过spi机制修改
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2023年04月23日 16时50分
  */
 @RpcSpi(single = false)

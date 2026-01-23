@@ -11,7 +11,7 @@ import top.uhyils.usher.rpc.netty.pojo.NettyInitDto;
 import top.uhyils.usher.util.LogUtil;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @version 1.0
  * @date 文件创建日期 2021年06月10日 08时45分
  */

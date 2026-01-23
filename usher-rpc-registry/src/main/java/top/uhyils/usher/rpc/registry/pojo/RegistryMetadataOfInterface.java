@@ -5,7 +5,7 @@ import java.io.Serializable;
 /**
  * 元数据之接口信息
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月26日 17时53分
  */
 public class RegistryMetadataOfInterface implements Serializable {

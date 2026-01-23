@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.exception;
 /**
  * rpc超时异常
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年12月31日 09时12分
  */
 public class RpcTimeOutException extends RuntimeException {

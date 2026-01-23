@@ -24,7 +24,7 @@ import top.uhyils.usher.util.LogUtil;
 /**
  * 组装请求工厂
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 12时38分
  */
 @RpcSpi

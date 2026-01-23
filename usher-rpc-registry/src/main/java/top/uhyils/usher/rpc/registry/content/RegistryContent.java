@@ -7,7 +7,7 @@ import top.uhyils.usher.rpc.registry.ConsumerRegistry;
 import top.uhyils.usher.rpc.registry.ProviderRegistry;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月27日 08时48分
  */
 public class RegistryContent {

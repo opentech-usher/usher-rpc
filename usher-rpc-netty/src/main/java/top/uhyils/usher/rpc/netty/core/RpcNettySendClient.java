@@ -8,7 +8,7 @@ import top.uhyils.usher.AbstractSendClient;
 import top.uhyils.usher.rpc.exchange.pojo.data.RpcData;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2024年12月05日 10时18分
  */
 public class RpcNettySendClient extends AbstractSendClient<RpcData, RpcData> {

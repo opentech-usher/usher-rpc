@@ -3,7 +3,7 @@ package top.uhyils.usher.rpc.enums;
 /**
  * 请求 or 响应编码
  *
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2020年12月18日 12时34分
  */
 public enum RpcTypeEnum {

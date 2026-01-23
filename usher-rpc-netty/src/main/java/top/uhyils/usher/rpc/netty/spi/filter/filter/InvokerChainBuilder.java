@@ -6,7 +6,7 @@ import top.uhyils.usher.rpc.netty.spi.filter.invoker.RpcInvoker;
 import top.uhyils.usher.rpc.spi.RpcSpiManager;
 
 /**
- * @author uhyils <247452312@qq.com>
+ * @author uhyils 「247452312@qq.com」
  * @date 文件创建日期 2021年01月19日 07时52分
  */
 public class InvokerChainBuilder {
