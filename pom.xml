@@ -9,13 +9,13 @@
     <parent>
         <groupId>top.uhyils.usher</groupId>
         <artifactId>usher-dependencies</artifactId>
-        <version>2.1.2.2.usher-SNAPSHOT</version>
+        <version>2.1.2.2.usher</version>
         <relativePath>../usher-dependencies/pom.xml</relativePath>
     </parent>
     <name>usher-rpc</name>
     <description>a rpc for no spring</description>
 
-    <version>2.1.2.2.usher-SNAPSHOT</version>
+    <version>2.1.2.2.usher</version>
     <packaging>pom</packaging>
 
     <url>https://gitee.com/opentech_usher/usher-rpc</url>
